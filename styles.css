@@ -39,7 +39,6 @@
 .review-list li{display:flex;flex-direction:column;padding:14px 0 0;border-top:1px solid #9a8566;min-width:0}
 .review-list h3{font:800 1.05rem/1.3 var(--body);margin:0 0 5px}
 .review-list p{font-weight:550;color:#514438;margin:0 0 4px;max-width:34ch}
-.review-list a{display:inline-flex;align-items:center;align-self:start;min-height:44px;margin-top:auto;color:var(--rust);font-size:.82rem;font-weight:750}
 .prep li{padding-top:13px;border-top:1px solid #9a8566}
 @media(max-width:690px){
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:24px}
@@ -54,3 +53,5 @@
   .review-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:390px){.review-list{grid-template-columns:minmax(0,1fr)}}
+
+.review-stars{align-self:flex-start;display:block;margin:0 0 9px;color:#7f451e;font:800 15px/1 var(--body);letter-spacing:.12em;white-space:nowrap}

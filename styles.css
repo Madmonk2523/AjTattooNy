@@ -13,3 +13,44 @@
 @media(max-width:690px){html{scroll-padding-top:115px}body{padding-bottom:calc(55px + env(safe-area-inset-bottom))}.header-inner{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;row-gap:0}.brand{min-height:54px;gap:7px}.brand>span{width:34px;height:34px;font-size:26px}.brand>b{font-size:18px}.header nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:6px 0;font-size:12px}.top-book{grid-column:2;grid-row:1;padding-inline:9px;font-size:12px;min-height:37px}.hero{padding-top:30px}.hero-grid,.studio-grid,.visit-grid{grid-template-columns:minmax(0,1fr);gap:24px}.hero h1{font-size:clamp(78px,18vw,116px)}.hero .eyebrow{margin-bottom:13px}.hero-text{margin-top:18px}.hero-actions{margin-top:17px}.hero .button{padding-inline:10px}.sign-art{aspect-ratio:1.48}.rule-band .shell{justify-content:center;min-height:44px;font-size:10px}.rule-band .shell span:nth-child(2),.rule-band .shell span:first-child{display:none}.studio-copy{border-left:0;padding-left:0}.section{padding:49px 0}.booking-head{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:20px}.prep{grid-template-columns:1fr;gap:14px}.prep li{padding-top:9px}.mobile-book{position:fixed;z-index:9;left:0;right:0;bottom:0;min-height:53px;display:flex;align-items:center;justify-content:space-between;gap:7px;padding:8px var(--gutter) calc(8px + env(safe-area-inset-bottom));background:#171613;color:#f6efde;border-top:1px solid #8a7557;text-decoration:none;font-size:12px}.mobile-book strong{background:#f4e7ca;color:#171613;padding:7px 12px;white-space:nowrap}}
 @media(max-width:360px){.hero h1{font-size:70px}.hero-actions .button{font-size:13px}.rule-band .shell{font-size:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+
+/* Borrow the sign’s black-and-cream palette. Keep the photographs and copy honest. */
+.hero{background:#1b1916;color:var(--paper);padding-block:clamp(32px,6vw,84px)}
+.hero::after{display:none}
+.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.94fr);gap:clamp(25px,6vw,78px)}
+.hero-kicker{color:#dcbb87;letter-spacing:.14em}
+.hero h1{font-size:clamp(76px,12vw,156px);line-height:.83;overflow-wrap:anywhere}
+.hero h1>span{color:#e2c18d;font-size:.43em;margin-top:11px}
+.hero-text{color:#e6dbcb}
+.hero .ink-button{background:#e7d1a7;color:#1b1916;border-color:#e7d1a7}
+.hero .ink-button:hover{background:#f6e3bb}
+.hero .border-button{color:#f7ebd8;border-color:#a59173}
+.hero .border-button:hover{background:#302a21}
+.hero a:focus-visible{outline-color:#ffe0a7}
+.sign-frame{background:#eee5d2;padding:clamp(14px,2.7vw,36px);outline:0;box-shadow:none;border:1px solid #907858}
+.sign-art{aspect-ratio:1;margin:0;border:0;background:#eee5d2}
+.sign-art img{object-fit:contain;filter:sepia(.18);mix-blend-mode:multiply}
+.sign-figure figcaption{color:#d4c3aa;font-size:12px;font-weight:650}
+.studio{border-bottom:1px solid var(--line)}
+.reviews{background:var(--light);border-bottom:1px solid var(--line)}
+.reviews-heading{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:clamp(22px,4vw,48px)}
+.reviews-heading>p{color:var(--muted);max-width:31ch}
+.review-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(18px,4vw,48px);row-gap:14px;list-style:none;margin:0 0 22px;padding:0}
+.review-list li{display:flex;flex-direction:column;padding:14px 0 0;border-top:1px solid #9a8566;min-width:0}
+.review-list h3{font:800 1.05rem/1.3 var(--body);margin:0 0 5px}
+.review-list p{font-weight:550;color:#514438;margin:0 0 4px;max-width:34ch}
+.review-list a{display:inline-flex;align-items:center;align-self:start;min-height:44px;margin-top:auto;color:var(--rust);font-size:.82rem;font-weight:750}
+.prep li{padding-top:13px;border-top:1px solid #9a8566}
+@media(max-width:690px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .hero h1{font-size:clamp(72px,18vw,112px)}
+  .hero h1>span{margin-top:8px}
+  .sign-figure{max-width:450px}
+  .sign-frame{padding:8px}
+  .sign-art{aspect-ratio:1.27}
+  .header nav{column-gap:7px}
+  .header nav a{display:inline-flex;align-items:center;min-height:39px}
+  .reviews-heading{align-items:start;flex-direction:column;gap:13px}
+  .review-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:390px){.review-list{grid-template-columns:minmax(0,1fr)}}
